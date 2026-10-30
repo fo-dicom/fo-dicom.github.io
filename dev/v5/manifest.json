@@ -1,4 +1,5 @@
 {
+  "docfx_version": "2.81.0+ba844df625370a6bd7c1ecab0d0ec4d1d9128ac4",
   "source_base_path": "D:/a/fo-dicom/fo-dicom/dev/Documentation/v5",
   "xrefmap": "xrefmap.yml",
   "files": [
@@ -6831,7 +6832,7 @@
       "Uid": null,
       "IsMRef": true,
       "Title": "FellowOakDicom.Network.IDicomServer<TServiceProvider>",
-      "Summary": "<pre><code sourcefile=\"obj/api/FellowOakDicom.Network.IDicomServer-1.yml\" sourcestartlinenumber=\"1\">Helper interface to ensure type safety when creating DICOM server objects via \n</code></pre>\n<pre><code class=\"lang-csharp\">DicomServer.Create</code></pre>\n<p sourcefile=\"obj/api/FellowOakDicom.Network.IDicomServer-1.yml\" sourcestartlinenumber=\"3\">overloads.</p>\n"
+      "Summary": "<p sourcefile=\"obj/api/FellowOakDicom.Network.IDicomServer-1.yml\" sourcestartlinenumber=\"1\">Helper interface to ensure type safety when creating DICOM server objects via</p>\n   <pre><code class=\"lang-csharp\">DicomServer.Create</code></pre>\n<p sourcefile=\"obj/api/FellowOakDicom.Network.IDicomServer-1.yml\" sourcestartlinenumber=\"5\">overloads.</p>\n"
     },
     {
       "type": "ManagedReference",

@@ -159,13 +159,14 @@ Class ImageLocalizer  <a class="header-action link-secondary" title="View source
   <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/FrameGeometry.cs/#L414"><i class="bi bi-code-slash"></i></a>
   </h3>
 
-  <div class="markdown level1 summary"><pre><code> This method calculates the localizer line of the sourceFrame that can be drawn on the destinationFrame.
- You should call the method CanDrawLocalizer prior to check if localizer calculation is valid on the two frames.
+  <div class="markdown level1 summary"><pre><code>This method calculates the localizer line of the sourceFrame that can be drawn on the destinationFrame.
+You should call the method CanDrawLocalizer prior to check if localizer calculation is valid on the two frames.
 
- This method returns the line of common pixels where the two images intersect.
- If the two images intersect, then it returns 
+This method returns the line of common pixels where the two images intersect.
+If the two images intersect, then it returns 
+
+&lt;pre&gt;&lt;code class=&quot;lang-csharp&quot;&gt;true&lt;/code&gt;&lt;/pre&gt;
 </code></pre>
-<pre><code class="lang-csharp">true</code></pre>
 <p>and the out parameters are filled with values. Otherwise the method returns</p>
 <pre><code class="lang-csharp">false</code></pre>
 </div>
