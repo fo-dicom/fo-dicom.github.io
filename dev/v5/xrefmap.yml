@@ -2888,6 +2888,19 @@ references:
   isSpec: "True"
   fullName: FellowOakDicom.DicomFile.IsPartial
   nameWithType: DicomFile.IsPartial
+- uid: FellowOakDicom.DicomFile.MaxInflatedDatasetLength
+  name: MaxInflatedDatasetLength
+  href: api/FellowOakDicom.DicomFile.html#FellowOakDicom_DicomFile_MaxInflatedDatasetLength
+  commentId: P:FellowOakDicom.DicomFile.MaxInflatedDatasetLength
+  fullName: FellowOakDicom.DicomFile.MaxInflatedDatasetLength
+  nameWithType: DicomFile.MaxInflatedDatasetLength
+- uid: FellowOakDicom.DicomFile.MaxInflatedDatasetLength*
+  name: MaxInflatedDatasetLength
+  href: api/FellowOakDicom.DicomFile.html#FellowOakDicom_DicomFile_MaxInflatedDatasetLength_
+  commentId: Overload:FellowOakDicom.DicomFile.MaxInflatedDatasetLength
+  isSpec: "True"
+  fullName: FellowOakDicom.DicomFile.MaxInflatedDatasetLength
+  nameWithType: DicomFile.MaxInflatedDatasetLength
 - uid: FellowOakDicom.DicomFile.OnSave
   name: OnSave()
   href: api/FellowOakDicom.DicomFile.html#FellowOakDicom_DicomFile_OnSave
