@@ -56534,6 +56534,15 @@ references:
   fullName.vb: FellowOakDicom.IO.Endian.SwapBytes(Integer, Byte(), Integer)
   nameWithType: Endian.SwapBytes(int, byte[], int)
   nameWithType.vb: Endian.SwapBytes(Integer, Byte(), Integer)
+- uid: FellowOakDicom.IO.Endian.SwapBytes(System.Int32,System.Span{System.Byte})
+  name: SwapBytes(int, Span<byte>)
+  href: api/FellowOakDicom.IO.Endian.html#FellowOakDicom_IO_Endian_SwapBytes_System_Int32_System_Span_System_Byte__
+  commentId: M:FellowOakDicom.IO.Endian.SwapBytes(System.Int32,System.Span{System.Byte})
+  name.vb: SwapBytes(Integer, Span(Of Byte))
+  fullName: FellowOakDicom.IO.Endian.SwapBytes(int, System.Span<byte>)
+  fullName.vb: FellowOakDicom.IO.Endian.SwapBytes(Integer, System.Span(Of Byte))
+  nameWithType: Endian.SwapBytes(int, Span<byte>)
+  nameWithType.vb: Endian.SwapBytes(Integer, Span(Of Byte))
 - uid: FellowOakDicom.IO.Endian.SwapBytes*
   name: SwapBytes
   href: api/FellowOakDicom.IO.Endian.html#FellowOakDicom_IO_Endian_SwapBytes_
@@ -56559,6 +56568,15 @@ references:
   fullName.vb: FellowOakDicom.IO.Endian.SwapBytes2(Byte(), Integer)
   nameWithType: Endian.SwapBytes2(byte[], int)
   nameWithType.vb: Endian.SwapBytes2(Byte(), Integer)
+- uid: FellowOakDicom.IO.Endian.SwapBytes2(System.Span{System.Byte})
+  name: SwapBytes2(Span<byte>)
+  href: api/FellowOakDicom.IO.Endian.html#FellowOakDicom_IO_Endian_SwapBytes2_System_Span_System_Byte__
+  commentId: M:FellowOakDicom.IO.Endian.SwapBytes2(System.Span{System.Byte})
+  name.vb: SwapBytes2(Span(Of Byte))
+  fullName: FellowOakDicom.IO.Endian.SwapBytes2(System.Span<byte>)
+  fullName.vb: FellowOakDicom.IO.Endian.SwapBytes2(System.Span(Of Byte))
+  nameWithType: Endian.SwapBytes2(Span<byte>)
+  nameWithType.vb: Endian.SwapBytes2(Span(Of Byte))
 - uid: FellowOakDicom.IO.Endian.SwapBytes2*
   name: SwapBytes2
   href: api/FellowOakDicom.IO.Endian.html#FellowOakDicom_IO_Endian_SwapBytes2_
@@ -56584,6 +56602,15 @@ references:
   fullName.vb: FellowOakDicom.IO.Endian.SwapBytes4(Byte(), Integer)
   nameWithType: Endian.SwapBytes4(byte[], int)
   nameWithType.vb: Endian.SwapBytes4(Byte(), Integer)
+- uid: FellowOakDicom.IO.Endian.SwapBytes4(System.Span{System.Byte})
+  name: SwapBytes4(Span<byte>)
+  href: api/FellowOakDicom.IO.Endian.html#FellowOakDicom_IO_Endian_SwapBytes4_System_Span_System_Byte__
+  commentId: M:FellowOakDicom.IO.Endian.SwapBytes4(System.Span{System.Byte})
+  name.vb: SwapBytes4(Span(Of Byte))
+  fullName: FellowOakDicom.IO.Endian.SwapBytes4(System.Span<byte>)
+  fullName.vb: FellowOakDicom.IO.Endian.SwapBytes4(System.Span(Of Byte))
+  nameWithType: Endian.SwapBytes4(Span<byte>)
+  nameWithType.vb: Endian.SwapBytes4(Span(Of Byte))
 - uid: FellowOakDicom.IO.Endian.SwapBytes4*
   name: SwapBytes4
   href: api/FellowOakDicom.IO.Endian.html#FellowOakDicom_IO_Endian_SwapBytes4_
@@ -56591,6 +56618,22 @@ references:
   isSpec: "True"
   fullName: FellowOakDicom.IO.Endian.SwapBytes4
   nameWithType: Endian.SwapBytes4
+- uid: FellowOakDicom.IO.Endian.SwapBytes8(System.Span{System.Byte})
+  name: SwapBytes8(Span<byte>)
+  href: api/FellowOakDicom.IO.Endian.html#FellowOakDicom_IO_Endian_SwapBytes8_System_Span_System_Byte__
+  commentId: M:FellowOakDicom.IO.Endian.SwapBytes8(System.Span{System.Byte})
+  name.vb: SwapBytes8(Span(Of Byte))
+  fullName: FellowOakDicom.IO.Endian.SwapBytes8(System.Span<byte>)
+  fullName.vb: FellowOakDicom.IO.Endian.SwapBytes8(System.Span(Of Byte))
+  nameWithType: Endian.SwapBytes8(Span<byte>)
+  nameWithType.vb: Endian.SwapBytes8(Span(Of Byte))
+- uid: FellowOakDicom.IO.Endian.SwapBytes8*
+  name: SwapBytes8
+  href: api/FellowOakDicom.IO.Endian.html#FellowOakDicom_IO_Endian_SwapBytes8_
+  commentId: Overload:FellowOakDicom.IO.Endian.SwapBytes8
+  isSpec: "True"
+  fullName: FellowOakDicom.IO.Endian.SwapBytes8
+  nameWithType: Endian.SwapBytes8
 - uid: FellowOakDicom.IO.Endian.Swap``1(``0[])
   name: Swap<T>(T[])
   href: api/FellowOakDicom.IO.Endian.html#FellowOakDicom_IO_Endian_Swap__1___0___
