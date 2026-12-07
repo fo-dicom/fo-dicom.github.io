@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="FellowOakDicom_Network_IDicomServerRegistry" data-uid="FellowOakDicom.Network.IDicomServerRegistry" class="text-break">
-Interface IDicomServerRegistry  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/DicomServerRegistry.cs/#L14"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Interface IDicomServerRegistry</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/DicomServerRegistry.cs/#L14"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -128,11 +135,11 @@ Interface IDicomServerRegistry  <a class="header-action link-secondary" title="V
 </h2>
 
 
-  <a id="FellowOakDicom_Network_IDicomServerRegistry_Get_" data-uid="FellowOakDicom.Network.IDicomServerRegistry.Get*"></a>
+  <a id="FellowOakDicom_Network_IDicomServerRegistry_Get_" data-uid="FellowOakDicom.Network.IDicomServerRegistry.Get*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_IDicomServerRegistry_Get_System_Int32_System_String_" data-uid="FellowOakDicom.Network.IDicomServerRegistry.Get(System.Int32,System.String)">
-  Get(int, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/DicomServerRegistry.cs/#L30"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Get(int, string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/DicomServerRegistry.cs/#L30"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets a running DICOM server listening on the provided port, or NULL if no such DICOM server exists.</p>
@@ -170,11 +177,11 @@ Interface IDicomServerRegistry  <a class="header-action link-secondary" title="V
 
 
 
-  <a id="FellowOakDicom_Network_IDicomServerRegistry_IsAvailable_" data-uid="FellowOakDicom.Network.IDicomServerRegistry.IsAvailable*"></a>
+  <a id="FellowOakDicom_Network_IDicomServerRegistry_IsAvailable_" data-uid="FellowOakDicom.Network.IDicomServerRegistry.IsAvailable*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_IDicomServerRegistry_IsAvailable_System_Int32_System_String_" data-uid="FellowOakDicom.Network.IDicomServerRegistry.IsAvailable(System.Int32,System.String)">
-  IsAvailable(int, string)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/DicomServerRegistry.cs/#L22"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">IsAvailable(int, string)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/DicomServerRegistry.cs/#L22"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Checks whether listening to the provided port at the provided IP address is still possible</p>
@@ -212,11 +219,11 @@ Interface IDicomServerRegistry  <a class="header-action link-secondary" title="V
 
 
 
-  <a id="FellowOakDicom_Network_IDicomServerRegistry_Register_" data-uid="FellowOakDicom.Network.IDicomServerRegistry.Register*"></a>
+  <a id="FellowOakDicom_Network_IDicomServerRegistry_Register_" data-uid="FellowOakDicom.Network.IDicomServerRegistry.Register*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_IDicomServerRegistry_Register_FellowOakDicom_Network_IDicomServer_System_Threading_Tasks_Task_" data-uid="FellowOakDicom.Network.IDicomServerRegistry.Register(FellowOakDicom.Network.IDicomServer,System.Threading.Tasks.Task)">
-  Register(IDicomServer, Task)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/DicomServerRegistry.cs/#L37"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Register(IDicomServer, Task)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/DicomServerRegistry.cs/#L37"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Register a new DICOM server</p>
@@ -253,11 +260,11 @@ Interface IDicomServerRegistry  <a class="header-action link-secondary" title="V
 
 
 
-  <a id="FellowOakDicom_Network_IDicomServerRegistry_Unregister_" data-uid="FellowOakDicom.Network.IDicomServerRegistry.Unregister*"></a>
+  <a id="FellowOakDicom_Network_IDicomServerRegistry_Unregister_" data-uid="FellowOakDicom.Network.IDicomServerRegistry.Unregister*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_IDicomServerRegistry_Unregister_FellowOakDicom_Network_DicomServerRegistration_" data-uid="FellowOakDicom.Network.IDicomServerRegistry.Unregister(FellowOakDicom.Network.DicomServerRegistration)">
-  Unregister(DicomServerRegistration)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/DicomServerRegistry.cs/#L43"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Unregister(DicomServerRegistration)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/DicomServerRegistry.cs/#L43"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Unregisters a DICOM server. This needs to happen when the DICOM server is stopped.</p>

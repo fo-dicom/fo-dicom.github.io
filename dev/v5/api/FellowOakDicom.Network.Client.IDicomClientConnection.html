@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="FellowOakDicom_Network_Client_IDicomClientConnection" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection" class="text-break">
-Interface IDicomClientConnection  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L10"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Interface IDicomClientConnection</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L10"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -134,11 +141,11 @@ Interface IDicomClientConnection  <a class="header-action link-secondary" title=
 </h2>
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_CanStillProcessPDataTF_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.CanStillProcessPDataTF*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_CanStillProcessPDataTF_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.CanStillProcessPDataTF*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_CanStillProcessPDataTF" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.CanStillProcessPDataTF">
-  CanStillProcessPDataTF
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L32"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">CanStillProcessPDataTF</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L32"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets whether or not the connection can still process P-DATA-TF
@@ -168,11 +175,11 @@ In this scenario, the connection can only be used for control PDUs anymore</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_IsSendNextMessageRequired_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.IsSendNextMessageRequired*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_IsSendNextMessageRequired_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.IsSendNextMessageRequired*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_IsSendNextMessageRequired" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.IsSendNextMessageRequired">
-  IsSendNextMessageRequired
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L25"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">IsSendNextMessageRequired</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L25"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets whether or not SendNextMessage is required, i.e. if any requests still have to be sent and there is no send loop currently running.</p>
@@ -200,11 +207,11 @@ In this scenario, the connection can only be used for control PDUs anymore</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_IsSendQueueEmpty_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.IsSendQueueEmpty*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_IsSendQueueEmpty_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.IsSendQueueEmpty*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_IsSendQueueEmpty" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.IsSendQueueEmpty">
-  IsSendQueueEmpty
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L37"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">IsSendQueueEmpty</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L37"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets whether or not the send queue is empty, i.e. if all requests are sent <em>and</em> handled</p>
@@ -232,11 +239,11 @@ In this scenario, the connection can only be used for control PDUs anymore</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_Listener_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.Listener*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_Listener_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.Listener*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_Listener" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.Listener">
-  Listener
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L20"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Listener</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L20"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the long running listener task that waits for incoming DICOM communication from the server.</p>
@@ -264,11 +271,11 @@ In this scenario, the connection can only be used for control PDUs anymore</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_NetworkStream_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.NetworkStream*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_NetworkStream_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.NetworkStream*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_NetworkStream" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.NetworkStream">
-  NetworkStream
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L15"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">NetworkStream</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L15"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Gets the network stream of this connection</p>
@@ -300,11 +307,49 @@ In this scenario, the connection can only be used for control PDUs anymore</p>
 </h2>
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnCStoreRequestAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnCStoreRequestAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnConnectionClosedAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnConnectionClosedAsync*" data-overload></a>
+
+  <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_OnConnectionClosedAsync_System_Exception_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnConnectionClosedAsync(System.Exception)">
+    <span dir="auto">OnConnectionClosedAsync(Exception)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L92"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Callback when connection is closed.</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">Task OnConnectionClosedAsync(Exception exception)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>exception</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception">Exception</a></dt>
+    <dd><p>Exception, if any, that forced connection to close.</p>
+</dd>
+  </dl>
+
+  <h4 class="section">Returns</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnCStoreRequestAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnCStoreRequestAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_OnCStoreRequestAsync_FellowOakDicom_Network_DicomCStoreRequest_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnCStoreRequestAsync(FellowOakDicom.Network.DicomCStoreRequest)">
-  OnCStoreRequestAsync(DicomCStoreRequest)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L139"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnCStoreRequestAsync(DicomCStoreRequest)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L139"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Callback for handling a client related C-STORE request, typically emanating from the client's C-GET request.</p>
@@ -339,49 +384,11 @@ In this scenario, the connection can only be used for control PDUs anymore</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnConnectionClosedAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnConnectionClosedAsync*"></a>
-
-  <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_OnConnectionClosedAsync_System_Exception_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnConnectionClosedAsync(System.Exception)">
-  OnConnectionClosedAsync(Exception)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L92"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>Callback when connection is closed.</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">Task OnConnectionClosedAsync(Exception exception)</code></pre>
-  </div>
-
-  <h4 class="section">Parameters</h4>
-  <dl class="parameters">
-    <dt><code>exception</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.exception">Exception</a></dt>
-    <dd><p>Exception, if any, that forced connection to close.</p>
-</dd>
-  </dl>
-
-  <h4 class="section">Returns</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.threading.tasks.task">Task</a></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-
-
-
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnNEventReportRequestAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnNEventReportRequestAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnNEventReportRequestAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnNEventReportRequestAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_OnNEventReportRequestAsync_FellowOakDicom_Network_DicomNEventReportRequest_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnNEventReportRequestAsync(FellowOakDicom.Network.DicomNEventReportRequest)">
-  OnNEventReportRequestAsync(DicomNEventReportRequest)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L150"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnNEventReportRequestAsync(DicomNEventReportRequest)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L150"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Callback for handling a client related N-EVENT-REPORT-RQ request, typically emanating from the client's N-ACTION request.</p>
@@ -416,11 +423,11 @@ In this scenario, the connection can only be used for control PDUs anymore</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnReceiveAbortAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnReceiveAbortAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnReceiveAbortAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnReceiveAbortAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_OnReceiveAbortAsync_FellowOakDicom_Network_DicomAbortSource_FellowOakDicom_Network_DicomAbortReason_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnReceiveAbortAsync(FellowOakDicom.Network.DicomAbortSource,FellowOakDicom.Network.DicomAbortReason)">
-  OnReceiveAbortAsync(DicomAbortSource, DicomAbortReason)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L86"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnReceiveAbortAsync(DicomAbortSource, DicomAbortReason)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L86"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Callback on receiving an abort message.</p>
@@ -457,11 +464,11 @@ In this scenario, the connection can only be used for control PDUs anymore</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnReceiveAssociationAcceptAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnReceiveAssociationAcceptAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnReceiveAssociationAcceptAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnReceiveAssociationAcceptAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_OnReceiveAssociationAcceptAsync_FellowOakDicom_Network_DicomAssociation_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnReceiveAssociationAcceptAsync(FellowOakDicom.Network.DicomAssociation)">
-  OnReceiveAssociationAcceptAsync(DicomAssociation)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L66"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnReceiveAssociationAcceptAsync(DicomAssociation)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L66"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Callback for handling association accept scenarios.</p>
@@ -495,11 +502,11 @@ In this scenario, the connection can only be used for control PDUs anymore</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnReceiveAssociationRejectAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnReceiveAssociationRejectAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnReceiveAssociationRejectAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnReceiveAssociationRejectAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_OnReceiveAssociationRejectAsync_FellowOakDicom_Network_DicomRejectResult_FellowOakDicom_Network_DicomRejectSource_FellowOakDicom_Network_DicomRejectReason_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnReceiveAssociationRejectAsync(FellowOakDicom.Network.DicomRejectResult,FellowOakDicom.Network.DicomRejectSource,FellowOakDicom.Network.DicomRejectReason)">
-  OnReceiveAssociationRejectAsync(DicomRejectResult, DicomRejectSource, DicomRejectReason)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L74"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnReceiveAssociationRejectAsync(DicomRejectResult, DicomRejectSource, DicomRejectReason)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L74"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Callback for handling association reject scenarios.</p>
@@ -539,11 +546,11 @@ In this scenario, the connection can only be used for control PDUs anymore</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnReceiveAssociationReleaseResponseAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnReceiveAssociationReleaseResponseAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnReceiveAssociationReleaseResponseAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnReceiveAssociationReleaseResponseAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_OnReceiveAssociationReleaseResponseAsync" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnReceiveAssociationReleaseResponseAsync">
-  OnReceiveAssociationReleaseResponseAsync()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L79"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnReceiveAssociationReleaseResponseAsync()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L79"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Callback on response from an association release.</p>
@@ -571,11 +578,11 @@ In this scenario, the connection can only be used for control PDUs anymore</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnRequestCompletedAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnRequestCompletedAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnRequestCompletedAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnRequestCompletedAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_OnRequestCompletedAsync_FellowOakDicom_Network_DicomRequest_FellowOakDicom_Network_DicomResponse_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnRequestCompletedAsync(FellowOakDicom.Network.DicomRequest,FellowOakDicom.Network.DicomResponse)">
-  OnRequestCompletedAsync(DicomRequest, DicomResponse)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L113"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnRequestCompletedAsync(DicomRequest, DicomResponse)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L113"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Callback when a request has been completed (a final response was received, causing it to be removed from the pending queue)
@@ -613,11 +620,11 @@ One request can only receive one completed response</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnRequestPendingAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnRequestPendingAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnRequestPendingAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnRequestPendingAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_OnRequestPendingAsync_FellowOakDicom_Network_DicomRequest_FellowOakDicom_Network_DicomResponse_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnRequestPendingAsync(FellowOakDicom.Network.DicomRequest,FellowOakDicom.Network.DicomResponse)">
-  OnRequestPendingAsync(DicomRequest, DicomResponse)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L121"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnRequestPendingAsync(DicomRequest, DicomResponse)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L121"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Callback when a request has received a pending response (this is not the final response, the request is still in the pending queue)
@@ -655,11 +662,11 @@ One request can receive multiple pending responses</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnRequestTimedOutAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnRequestTimedOutAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_OnRequestTimedOutAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnRequestTimedOutAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_OnRequestTimedOutAsync_FellowOakDicom_Network_DicomRequest_System_TimeSpan_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.OnRequestTimedOutAsync(FellowOakDicom.Network.DicomRequest,System.TimeSpan)">
-  OnRequestTimedOutAsync(DicomRequest, TimeSpan)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L128"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">OnRequestTimedOutAsync(DicomRequest, TimeSpan)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L128"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Callback when a request has timed out (no final response was received, but the timeout was exceeded and the request has been removed from the pending queue)</p>
@@ -696,11 +703,11 @@ One request can receive multiple pending responses</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_SendAbortAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendAbortAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_SendAbortAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendAbortAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_SendAbortAsync_FellowOakDicom_Network_DicomAbortSource_FellowOakDicom_Network_DicomAbortReason_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendAbortAsync(FellowOakDicom.Network.DicomAbortSource,FellowOakDicom.Network.DicomAbortReason)">
-  SendAbortAsync(DicomAbortSource, DicomAbortReason)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L60"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SendAbortAsync(DicomAbortSource, DicomAbortReason)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L60"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Send abort request.</p>
@@ -737,11 +744,11 @@ One request can receive multiple pending responses</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_SendAssociationReleaseRequestAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendAssociationReleaseRequestAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_SendAssociationReleaseRequestAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendAssociationReleaseRequestAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_SendAssociationReleaseRequestAsync" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendAssociationReleaseRequestAsync">
-  SendAssociationReleaseRequestAsync()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L53"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SendAssociationReleaseRequestAsync()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L53"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Send association release request.</p>
@@ -769,11 +776,11 @@ One request can receive multiple pending responses</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_SendAssociationRequestAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendAssociationRequestAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_SendAssociationRequestAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendAssociationRequestAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_SendAssociationRequestAsync_FellowOakDicom_Network_DicomAssociation_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendAssociationRequestAsync(FellowOakDicom.Network.DicomAssociation)">
-  SendAssociationRequestAsync(DicomAssociation)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L48"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SendAssociationRequestAsync(DicomAssociation)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L48"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Send association request.</p>
@@ -807,11 +814,11 @@ One request can receive multiple pending responses</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_SendNextMessageAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendNextMessageAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_SendNextMessageAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendNextMessageAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_SendNextMessageAsync" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendNextMessageAsync">
-  SendNextMessageAsync()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L105"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SendNextMessageAsync()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L105"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Sometimes, DICOM requests can be enqueued but not immediately sent. This can happen for the following reasons:
@@ -841,11 +848,11 @@ One request can receive multiple pending responses</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_SendRequestAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendRequestAsync*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_SendRequestAsync_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendRequestAsync*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_SendRequestAsync_FellowOakDicom_Network_DicomRequest_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.SendRequestAsync(FellowOakDicom.Network.DicomRequest)">
-  SendRequestAsync(DicomRequest)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L98"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SendRequestAsync(DicomRequest)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L98"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Send request from service.</p>
@@ -879,11 +886,11 @@ One request can receive multiple pending responses</p>
 
 
 
-  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_StartListener_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.StartListener*"></a>
+  <a id="FellowOakDicom_Network_Client_IDicomClientConnection_StartListener_" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.StartListener*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Client_IDicomClientConnection_StartListener" data-uid="FellowOakDicom.Network.Client.IDicomClientConnection.StartListener">
-  StartListener()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L42"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">StartListener()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Client/DicomClientConnection.cs/#L42"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Opens a long running listener task that waits for incoming DICOM communication</p>

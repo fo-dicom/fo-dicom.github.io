@@ -23,10 +23,16 @@
       <meta name="loc:tocFilter" content="Filter by title">
       <meta name="loc:nextArticle" content="Next">
       <meta name="loc:prevArticle" content="Previous">
+      <meta name="loc:pagePrev" content="Previous">
+      <meta name="loc:pageNext" content="Next">
+      <meta name="loc:anchor" content="Anchor">
       <meta name="loc:themeLight" content="Light">
       <meta name="loc:themeDark" content="Dark">
       <meta name="loc:themeAuto" content="Auto">
       <meta name="loc:changeTheme" content="Change theme">
+      <meta name="loc:changeVersion" content="Change version">
+      <meta name="loc:changeLocale" content="Change locale">
+      <meta name="loc:changeMoniker" content="Change moniker">
       <meta name="loc:copy" content="Copy">
       <meta name="loc:downloadPdf" content="Download PDF">
 
@@ -89,7 +95,8 @@
 
 
   <h1 id="FellowOakDicom_Network_Tls_DefaultTlsInitiator" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator" class="text-break">
-Class DefaultTlsInitiator  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L18"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Class DefaultTlsInitiator</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L18"><i class="bi bi-code-slash"></i></a>
   </h1>
 
   <div class="facts text-secondary">
@@ -167,11 +174,11 @@ This implementation will use windows certificate store in order to validate the 
 </h2>
 
 
-  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator__ctor_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.#ctor*"></a>
+  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator__ctor_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.#ctor*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Tls_DefaultTlsInitiator__ctor" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.#ctor">
-  DefaultTlsInitiator()
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L51"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">DefaultTlsInitiator()</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L51"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -197,43 +204,11 @@ This implementation will use windows certificate store in order to validate the 
 </h2>
 
 
-  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_CertificateValidationCallback_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.CertificateValidationCallback*"></a>
-
-  <h3 id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_CertificateValidationCallback" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.CertificateValidationCallback">
-  CertificateValidationCallback
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L49"><i class="bi bi-code-slash"></i></a>
-  </h3>
-
-  <div class="markdown level1 summary"><p>The callback that will be invoked after validating the certificate of the server</p>
-</div>
-  <div class="markdown level1 conceptual"></div>
-
-  <div class="codewrapper">
-    <pre><code class="lang-csharp hljs">public RemoteCertificateValidationCallback CertificateValidationCallback { get; set; }</code></pre>
-  </div>
-
-
-
-
-
-  <h4 class="section">Property Value</h4>
-  <dl class="parameters">
-    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.security.remotecertificatevalidationcallback">RemoteCertificateValidationCallback</a></dt>
-    <dd></dd>
-  </dl>
-
-
-
-
-
-
-
-
-  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_Certificates_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.Certificates*"></a>
+  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_Certificates_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.Certificates*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_Certificates" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.Certificates">
-  Certificates
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L34"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Certificates</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L34"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The certificates that will be used to authenticate the client itself</p>
@@ -261,11 +236,43 @@ This implementation will use windows certificate store in order to validate the 
 
 
 
-  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_CheckCertificateRevocation_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.CheckCertificateRevocation*"></a>
+  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_CertificateValidationCallback_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.CertificateValidationCallback*" data-overload></a>
+
+  <h3 id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_CertificateValidationCallback" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.CertificateValidationCallback">
+    <span dir="auto">CertificateValidationCallback</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L49"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>The callback that will be invoked after validating the certificate of the server</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public RemoteCertificateValidationCallback CertificateValidationCallback { get; set; }</code></pre>
+  </div>
+
+
+
+
+
+  <h4 class="section">Property Value</h4>
+  <dl class="parameters">
+    <dt><a class="xref" href="https://learn.microsoft.com/dotnet/api/system.net.security.remotecertificatevalidationcallback">RemoteCertificateValidationCallback</a></dt>
+    <dd></dd>
+  </dl>
+
+
+
+
+
+
+
+
+  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_CheckCertificateRevocation_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.CheckCertificateRevocation*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_CheckCertificateRevocation" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.CheckCertificateRevocation">
-  CheckCertificateRevocation
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L44"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">CheckCertificateRevocation</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L44"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Whether or not the certificate revocation list should be checked during authentication</p>
@@ -293,11 +300,11 @@ This implementation will use windows certificate store in order to validate the 
 
 
 
-  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_IgnoreSslPolicyErrors_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.IgnoreSslPolicyErrors*"></a>
+  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_IgnoreSslPolicyErrors_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.IgnoreSslPolicyErrors*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_IgnoreSslPolicyErrors" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.IgnoreSslPolicyErrors">
-  IgnoreSslPolicyErrors
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L24"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">IgnoreSslPolicyErrors</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L24"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Whether or not to ignore any certificate validation errors that occur when authenticating as a client over SSL</p>
@@ -325,11 +332,11 @@ This implementation will use windows certificate store in order to validate the 
 
 
 
-  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_Protocols_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.Protocols*"></a>
+  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_Protocols_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.Protocols*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_Protocols" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.Protocols">
-  Protocols
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L39"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">Protocols</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L39"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The protocols that should be supported</p>
@@ -357,11 +364,11 @@ This implementation will use windows certificate store in order to validate the 
 
 
 
-  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_SslHandshakeTimeout_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.SslHandshakeTimeout*"></a>
+  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_SslHandshakeTimeout_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.SslHandshakeTimeout*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_SslHandshakeTimeout" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.SslHandshakeTimeout">
-  SslHandshakeTimeout
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L29"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">SslHandshakeTimeout</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L29"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>The timeout after which TLS authentication will be considered to have failed</p>
@@ -393,11 +400,11 @@ This implementation will use windows certificate store in order to validate the 
 </h2>
 
 
-  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_InitiateTls_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.InitiateTls*"></a>
+  <a id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_InitiateTls_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.InitiateTls*" data-overload></a>
 
   <h3 id="FellowOakDicom_Network_Tls_DefaultTlsInitiator_InitiateTls_System_IO_Stream_System_String_System_Int32_" data-uid="FellowOakDicom.Network.Tls.DefaultTlsInitiator.InitiateTls(System.IO.Stream,System.String,System.Int32)">
-  InitiateTls(Stream, string, int)
-  <a class="header-action link-secondary" title="View source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L54"><i class="bi bi-code-slash"></i></a>
+    <span dir="auto">InitiateTls(Stream, string, int)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Network/Tls/DefaultTlsInitiator.cs/#L54"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Initiate a tls connection</p>
