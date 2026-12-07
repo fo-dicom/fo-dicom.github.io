@@ -116,6 +116,7 @@
 <li>Fix <code>ByteBufferByteSource.GetBytes</code> copying too many bytes and advancing <code>Position</code> too far when a read spans more than one buffer, and reject an output buffer too small for <code>count</code> bytes at <code>index</code> before reading (#2200)</li>
 <li>Add <code>Span&lt;byte&gt;</code> overloads <code>Endian.SwapBytes(int, Span&lt;byte&gt;)</code>, <code>Endian.SwapBytes2</code>, <code>Endian.SwapBytes4</code> and new <code>Endian.SwapBytes8</code>, and vectorize byte swapping for 2, 4 and 8 byte units (#2199)</li>
 <li>Fix DICOM JSON serialization of empty single-valued text elements (ST, LT, UT, UR) writing &quot;Value&quot;:[null] instead of omitting the Value member (#2162)</li>
+<li>Fix EndOfStreamException when reading a DICOM file from an unseekable stream whose length is an exact multiple of the 4096 bytes (#2214)</li>
 </ul>
 <h3 id="526-2026-03-30">5.2.6 (2026-03-30)</h3>
 <ul>
