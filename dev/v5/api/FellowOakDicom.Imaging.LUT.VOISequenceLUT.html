@@ -176,7 +176,7 @@
 
   <h3 id="FellowOakDicom_Imaging_LUT_VOISequenceLUT__ctor_FellowOakDicom_DicomDataset_" data-uid="FellowOakDicom.Imaging.LUT.VOISequenceLUT.#ctor(FellowOakDicom.DicomDataset)">
     <span dir="auto">VOISequenceLUT(DicomDataset)</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L29"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L31"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Initialize new instance of <a class="xref" href="FellowOakDicom.Imaging.LUT.VOISequenceLUT.html">VOISequenceLUT</a> using the specified VOI LUT Descriptor and Data</p>
@@ -204,6 +204,42 @@
 
 
 
+  <a id="FellowOakDicom_Imaging_LUT_VOISequenceLUT__ctor_" data-uid="FellowOakDicom.Imaging.LUT.VOISequenceLUT.#ctor*" data-overload></a>
+
+  <h3 id="FellowOakDicom_Imaging_LUT_VOISequenceLUT__ctor_FellowOakDicom_DicomDataset_System_Boolean_" data-uid="FellowOakDicom.Imaging.LUT.VOISequenceLUT.#ctor(FellowOakDicom.DicomDataset,System.Boolean)">
+    <span dir="auto">VOISequenceLUT(DicomDataset, bool)</span>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L41"><i class="bi bi-code-slash"></i></a>
+  </h3>
+
+  <div class="markdown level1 summary"><p>Initialize new instance of <a class="xref" href="FellowOakDicom.Imaging.LUT.VOISequenceLUT.html">VOISequenceLUT</a> using the specified VOI LUT Descriptor and Data</p>
+</div>
+  <div class="markdown level1 conceptual"></div>
+
+  <div class="codewrapper">
+    <pre><code class="lang-csharp hljs">public VOISequenceLUT(DicomDataset voiLUTSequenceItem, bool signedInput)</code></pre>
+  </div>
+
+  <h4 class="section">Parameters</h4>
+  <dl class="parameters">
+    <dt><code>voiLUTSequenceItem</code> <a class="xref" href="FellowOakDicom.DicomDataset.html">DicomDataset</a></dt>
+    <dd><p>VOI LUT Sequence item</p>
+</dd>
+    <dt><code>signedInput</code> <a class="xref" href="https://learn.microsoft.com/dotnet/api/system.boolean">bool</a></dt>
+    <dd><p>True if the input of the VOI LUT (the output of the Modality LUT stage) can be negative</p>
+</dd>
+  </dl>
+
+
+
+
+
+
+
+
+
+
+
+
   <h2 class="section" id="properties">Properties
 </h2>
 
@@ -212,7 +248,7 @@
 
   <h3 id="FellowOakDicom_Imaging_LUT_VOISequenceLUT_IsValid" data-uid="FellowOakDicom.Imaging.LUT.VOISequenceLUT.IsValid">
     <span dir="auto">IsValid</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L39"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L52"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Returns true if the lookup table is valid</p>
@@ -244,7 +280,7 @@
 
   <h3 id="FellowOakDicom_Imaging_LUT_VOISequenceLUT_Item_System_Double_" data-uid="FellowOakDicom.Imaging.LUT.VOISequenceLUT.Item(System.Double)">
     <span dir="auto">this[double]</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L49"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L62"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Indexer to transform input value into output value</p>
@@ -282,7 +318,7 @@
 
   <h3 id="FellowOakDicom_Imaging_LUT_VOISequenceLUT_MaximumOutputValue" data-uid="FellowOakDicom.Imaging.LUT.VOISequenceLUT.MaximumOutputValue">
     <span dir="auto">MaximumOutputValue</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L43"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L56"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Get the maximum output value</p>
@@ -314,7 +350,7 @@
 
   <h3 id="FellowOakDicom_Imaging_LUT_VOISequenceLUT_MinimumOutputValue" data-uid="FellowOakDicom.Imaging.LUT.VOISequenceLUT.MinimumOutputValue">
     <span dir="auto">MinimumOutputValue</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L41"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L54"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Get the minimum output value</p>
@@ -346,7 +382,7 @@
 
   <h3 id="FellowOakDicom_Imaging_LUT_VOISequenceLUT_NumberOfBitsPerEntry" data-uid="FellowOakDicom.Imaging.LUT.VOISequenceLUT.NumberOfBitsPerEntry">
     <span dir="auto">NumberOfBitsPerEntry</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L45"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L58"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -377,7 +413,7 @@
 
   <h3 id="FellowOakDicom_Imaging_LUT_VOISequenceLUT_NumberOfEntries" data-uid="FellowOakDicom.Imaging.LUT.VOISequenceLUT.NumberOfEntries">
     <span dir="auto">NumberOfEntries</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L47"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L60"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"></div>
@@ -412,7 +448,7 @@
 
   <h3 id="FellowOakDicom_Imaging_LUT_VOISequenceLUT_Recalculate" data-uid="FellowOakDicom.Imaging.LUT.VOISequenceLUT.Recalculate">
     <span dir="auto">Recalculate()</span>
-  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L75"><i class="bi bi-code-slash"></i></a>
+  <a class="header-action link-secondary" title="View Source" href="https://github.com/fo-dicom/fo-dicom/blob/development/FO-DICOM.Core/Imaging/LUT/VOISequenceLUT.cs/#L88"><i class="bi bi-code-slash"></i></a>
   </h3>
 
   <div class="markdown level1 summary"><p>Forces the recalculation of LUT</p>

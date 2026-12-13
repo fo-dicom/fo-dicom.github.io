@@ -65987,6 +65987,15 @@ references:
   fullName.vb: FellowOakDicom.Imaging.LUT.VOISequenceLUT.New(FellowOakDicom.DicomDataset)
   nameWithType: VOISequenceLUT.VOISequenceLUT(DicomDataset)
   nameWithType.vb: VOISequenceLUT.New(DicomDataset)
+- uid: FellowOakDicom.Imaging.LUT.VOISequenceLUT.#ctor(FellowOakDicom.DicomDataset,System.Boolean)
+  name: VOISequenceLUT(DicomDataset, bool)
+  href: api/FellowOakDicom.Imaging.LUT.VOISequenceLUT.html#FellowOakDicom_Imaging_LUT_VOISequenceLUT__ctor_FellowOakDicom_DicomDataset_System_Boolean_
+  commentId: M:FellowOakDicom.Imaging.LUT.VOISequenceLUT.#ctor(FellowOakDicom.DicomDataset,System.Boolean)
+  name.vb: New(DicomDataset, Boolean)
+  fullName: FellowOakDicom.Imaging.LUT.VOISequenceLUT.VOISequenceLUT(FellowOakDicom.DicomDataset, bool)
+  fullName.vb: FellowOakDicom.Imaging.LUT.VOISequenceLUT.New(FellowOakDicom.DicomDataset, Boolean)
+  nameWithType: VOISequenceLUT.VOISequenceLUT(DicomDataset, bool)
+  nameWithType.vb: VOISequenceLUT.New(DicomDataset, Boolean)
 - uid: FellowOakDicom.Imaging.LUT.VOISequenceLUT.#ctor*
   name: VOISequenceLUT
   href: api/FellowOakDicom.Imaging.LUT.VOISequenceLUT.html#FellowOakDicom_Imaging_LUT_VOISequenceLUT__ctor_
